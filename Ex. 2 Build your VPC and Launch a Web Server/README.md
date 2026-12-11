@@ -81,34 +81,49 @@ Create a simple HTML page and verify that it can be accessed from a web browser 
 
 ## Workflow (Student Explanation)
 
-(Write the steps you followed in your own words)
 
-1. A Virtual Private Cloud (VPC) was designed and created with the CIDR block 10.0.0.0/16 to establish a secure and isolated network environment within AWS.
 
-2. A public subnet was configured within the VPC with the CIDR range 10.0.1.0/24, and auto-assign public IPv4 addresses was enabled to allow internet connectivity for instances.
-3. An Internet Gateway was created and attached to the VPC, followed by the setup of a route table with a default route (0.0.0.0/0) pointing to the gateway, and the route table was associated with the public subnet.
-4. A security group was established to permit inbound SSH (port 22) and HTTP (port 80) traffic, and an EC2 instance was launched using the Amazon Linux 2 AMI, associated with the security group and a key pair.
-5. The Apache HTTPD web server was installed and started on the EC2 instance, a simple HTML webpage was created, and its accessibility was verified through the public IP address of the instance via a web browser.
+1. A Virtual Private Cloud was created with the CIDR block 10.0.0.0/16 to provide an isolated network environment in AWS.
 
----
+2. A public subnet with the CIDR block 10.0.1.0/24 was created inside the VPC, and auto-assign public IP was enabled so that instances can be accessed from the internet.
+
+3. An Internet Gateway was created and attached to the VPC to allow communication between the VPC and the internet.
+
+4. A route table was created and a default route 0.0.0.0/0 was added pointing to the Internet Gateway, then the route table was associated with the public subnet.
+
+5. A security group was created to act as a firewall, allowing inbound traffic on port 22 for SSH and port 80 for HTTP.
+
+6. An EC2 instance using Amazon Linux 2 and t2.micro instance type was launched in the public subnet with the created security group and key pair.
+
+7. Apache HTTP server was installed and started on the EC2 instance, a simple HTML page was created, and the web server was accessed successfully using the public IP address in a web browser.
+
 
 ## Output Screenshots (Attach 3)
 
 ### Screenshot 1: VPC and Subnet Details
 
-![alt text](<Screenshot 2026-11-04 134904.png>)
+<img width="1920" height="1200" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/7a3423e0-3b28-4022-af31-e7645217db35" />
+
 
 ---
 
 ### Screenshot 2: EC2 Instance Running
 
-![alt text](<Screenshot 2026-11-04 134924.png>)
+<img width="1920" height="1200" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/33d6fd23-602f-4b53-be23-c3845b1b7c8f" />
+
+
+
+<img width="1255" height="654" alt="image" src="https://github.com/user-attachments/assets/bf9e69b6-e232-41b8-aaad-aa4c1dbefbb1" />
+
+
 
 ---
 
 ### Screenshot 3: Web Server Output in Browser
 
-![alt text](<Screenshot 2026-11-04 134942.png>)
+
+<img width="1907" height="1135" alt="Screenshot 2026-02-21 124745" src="https://github.com/user-attachments/assets/bc5204b0-a30d-4f1e-908c-bfe3c66cdb8a" />
+
 
 ---
 
